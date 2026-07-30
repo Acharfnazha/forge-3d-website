@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>FORGE — Strength, Engineered</title>
+  <meta name="description" content="FORGE is a temple of iron. Strength, conditioning, combat and mobility — engineered in the dark." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= PRELOADER ================= -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__logo">FORGE<span class="preloader__dot">.</span></div>
+      <div class="preloader__bar"><div class="preloader__fill" id="preloaderFill"></div></div>
+      <div class="preloader__pct" id="preloaderPct">00</div>
+    </div>
+  </div>
+
+  <!-- ================= WEBGL LAYER ================= -->
+  <canvas id="gl" aria-hidden="true"></canvas>
+
+  <!-- ================= GRAIN ================= -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top">FORGE<span>.</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a class="nav__link" href="#programs">PROGRAMS</a>
+      <span class="nav__sep" aria-hidden="true"></span>
+      <a class="nav__link" href="#method">METHOD</a>
+      <span class="nav__sep" aria-hidden="true"></span>
+      <a class="nav__link" href="#membership">MEMBERSHIP</a>
+    </nav>
+    <a class="btn-pill nav__cta" href="#join">JOIN NOW</a>
+  </header>
+
+  <!-- ================= PROGRESS RAIL ================= -->
+  <div class="rail" aria-hidden="true">
+    <div class="rail__track"><div class="rail__thumb" id="railThumb"></div></div>
+  </div>
+
+  <main id="top">
+
+    <!-- ================= HERO (scrubbed film) ================= -->
+    <section class="hero" id="hero">
+      <div class="hero__sticky">
+        <video class="hero__video" id="heroVideo" muted playsinline preload="auto"></video>
+        <div class="hero__shade" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal-line">A TEMPLE OF IRON — EST. 2019</p>
+          <h1 class="hero__title" id="heroTitle">
+            <span class="hero__line"><span>FORGED</span></span>
+            <span class="hero__line"><span>IN&nbsp;THE</span></span>
+            <span class="hero__line hero__line--accent"><span>DARK</span></span>
+          </h1>
+          <p class="hero__sub">Scroll to enter</p>
+        </div>
+
+        <div class="hero__meta hero__meta--left">
+          <span>34.0522° N</span><span>118.2437° W</span>
+        </div>
+        <div class="hero__meta hero__meta--right">
+          <span>OPEN 24 / 7</span><span>NO MIRRORS. NO EXCUSES.</span>
+        </div>
+
+        <div class="hero__scrollcue" aria-hidden="true">
+          <div class="hero__scrollcue-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__inner">
+        <span class="marquee__group">
+          STRENGTH&nbsp;·&nbsp;DISCIPLINE&nbsp;·&nbsp;IRON&nbsp;·&nbsp;SWEAT&nbsp;·&nbsp;REPEAT&nbsp;·&nbsp;
+        </span><span class="marquee__group">
+          STRENGTH&nbsp;·&nbsp;DISCIPLINE&nbsp;·&nbsp;IRON&nbsp;·&nbsp;SWEAT&nbsp;·&nbsp;REPEAT&nbsp;·&nbsp;
+        </span>
+      </div>
+    </div>
+
+    <!-- ================= MANIFESTO ================= -->
+    <section class="manifesto" id="method">
+      <p class="manifesto__eyebrow">01 — THE METHOD</p>
+      <p class="manifesto__text" id="manifestoText">
+        We built a gym the way a blacksmith builds a blade — heat, pressure, and
+        patience. No neon. No selfie walls. Just calibrated iron, chalk in the
+        air, and coaches who count every rep like it owes them money. You will
+        not be motivated here. You will be <em>transformed</em>.
+      </p>
+      <div class="manifesto__rule" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================= PROGRAMS (horizontal) ================= -->
+    <section class="programs" id="programs">
+      <div class="programs__sticky">
+        <div class="programs__head">
+          <p class="programs__eyebrow">02 — PROGRAMS</p>
+          <h2 class="programs__title">CHOOSE YOUR WEAPON</h2>
+        </div>
+        <div class="programs__track" id="programsTrack">
+
+          <article class="pcard">
+            <div class="pcard__num">01</div>
+            <h3 class="pcard__title">STRENGTH</h3>
+            <p class="pcard__body">Barbell fundamentals to elite totals. Squat, hinge,
+              press, pull — programmed in twelve-week waves that never stop climbing.</p>
+            <div class="pcard__tags"><span class="tag">POWERLIFTING</span><span class="tag">OLY</span></div>
+            <div class="pcard__foot"><span>5×&nbsp;/&nbsp;WEEK</span><span class="pcard__arrow">→</span></div>
+          </article>
+
+          <article class="pcard">
+            <div class="pcard__num">02</div>
+            <h3 class="pcard__title">CONDITIONING</h3>
+            <p class="pcard__body">Engine work in the dark room — sleds, ropes, and
+              intervals tuned to your heart-rate zones. Leave your lungs at the door.</p>
+            <div class="pcard__tags"><span class="tag">HIIT</span><span class="tag">ZONE&nbsp;2</span></div>
+            <div class="pcard__foot"><span>4×&nbsp;/&nbsp;WEEK</span><span class="pcard__arrow">→</span></div>
+          </article>
+
+          <article class="pcard">
+            <div class="pcard__num">03</div>
+            <h3 class="pcard__title">COMBAT</h3>
+            <p class="pcard__body">Boxing and kickboxing fundamentals under fight-gym
+              lighting. Footwork, timing, and the confidence that follows both.</p>
+            <div class="pcard__tags"><span class="tag">BOXING</span><span class="tag">MUAY&nbsp;THAI</span></div>
+            <div class="pcard__foot"><span>3×&nbsp;/&nbsp;WEEK</span><span class="pcard__arrow">→</span></div>
+          </article>
+
+          <article class="pcard">
+            <div class="pcard__num">04</div>
+            <h3 class="pcard__title">MOBILITY</h3>
+            <p class="pcard__body">The quiet hour. Loaded stretching, breath work and
+              joint prep — because heavy is earned by moving well first.</p>
+            <div class="pcard__tags"><span class="tag">RECOVERY</span><span class="tag">BREATH</span></div>
+            <div class="pcard__foot"><span>2×&nbsp;/&nbsp;WEEK</span><span class="pcard__arrow">→</span></div>
+          </article>
+
+          <article class="pcard pcard--cta">
+            <h3 class="pcard__title pcard__title--sm">NOT SURE<br/>WHERE TO START?</h3>
+            <p class="pcard__body">Book a free assessment. We test, you train.</p>
+            <a class="btn-pill" href="#join">BOOK ASSESSMENT</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FILM (scale-in) ================= -->
+    <section class="film" id="film">
+      <div class="film__sticky">
+        <div class="film__frame" id="filmFrame">
+          <video class="film__video" id="filmVideo" muted playsinline loop preload="metadata"></video>
+          <div class="film__shade" aria-hidden="true"></div>
+        </div>
+        <blockquote class="film__quote" id="filmQuote">
+          <p>“The body keeps<br/>the score.<br/><span>We settle it.</span>”</p>
+          <cite>— HEAD COACH, FORGE</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats">
+      <p class="stats__eyebrow">03 — THE NUMBERS</p>
+      <div class="stats__grid">
+        <div class="stat"><div class="stat__num" data-count="2400" data-suffix="+">0</div><div class="stat__label">MEMBERS FORGED</div></div>
+        <div class="stat"><div class="stat__num" data-count="38">0</div><div class="stat__label">COACHES ON THE FLOOR</div></div>
+        <div class="stat"><div class="stat__num" data-count="24" data-suffix="/7">0</div><div class="stat__label">ALWAYS OPEN</div></div>
+        <div class="stat"><div class="stat__num" data-count="12" data-suffix="T">0</div><div class="stat__label">OF IRON ON THE RACKS</div></div>
+      </div>
+    </section>
+
+    <!-- ================= MEMBERSHIP ================= -->
+    <section class="pricing" id="membership">
+      <p class="pricing__eyebrow">04 — MEMBERSHIP</p>
+      <h2 class="pricing__title">PAY FOR IRON.<br/>NOT FOR CHROME.</h2>
+      <div class="pricing__grid">
+
+        <article class="price">
+          <h3 class="price__name">APPRENTICE</h3>
+          <div class="price__amount">$49<span>/mo</span></div>
+          <ul class="price__list">
+            <li>24/7 floor access</li>
+            <li>Open-gym programming</li>
+            <li>Locker &amp; towel service</li>
+          </ul>
+          <a class="btn-ghost" href="#join">START</a>
+        </article>
+
+        <article class="price price--featured">
+          <div class="price__flag">MOST FORGED</div>
+          <h3 class="price__name">BLACKSMITH</h3>
+          <div class="price__amount">$89<span>/mo</span></div>
+          <ul class="price__list">
+            <li>Everything in Apprentice</li>
+            <li>All coached programs</li>
+            <li>Quarterly testing &amp; plan</li>
+            <li>Recovery room access</li>
+          </ul>
+          <a class="btn-pill" href="#join">START 7-DAY TRIAL</a>
+        </article>
+
+        <article class="price">
+          <h3 class="price__name">MASTER</h3>
+          <div class="price__amount">$159<span>/mo</span></div>
+          <ul class="price__list">
+            <li>Everything in Blacksmith</li>
+            <li>2× monthly 1-on-1 coaching</li>
+            <li>Nutrition periodization</li>
+          </ul>
+          <a class="btn-ghost" href="#join">START</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="cta" id="join">
+      <video class="cta__video" id="ctaVideo" muted playsinline loop preload="metadata"></video>
+      <div class="cta__shade" aria-hidden="true"></div>
+      <div class="cta__content">
+        <p class="cta__eyebrow">THE DOOR IS HEAVY ON PURPOSE</p>
+        <h2 class="cta__title">ENTER<br/>THE&nbsp;FORGE</h2>
+        <a class="btn-pill btn-pill--lg" href="#" id="ctaBtn">CLAIM YOUR FIRST WEEK — FREE</a>
+        <p class="cta__note">No contracts. No mirrors. No excuses.</p>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__brand">FORGE<span>.</span></div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <p class="footer__head">VISIT</p>
+            <p class="footer__body">440 Crucible Ave<br/>Iron District<br/>Open 24 / 7</p>
+          </div>
+          <div class="footer__col">
+            <p class="footer__head">FOLLOW</p>
+            <a class="footer__link" href="#">INSTAGRAM</a>
+            <a class="footer__link" href="#">YOUTUBE</a>
+            <a class="footer__link" href="#">SPOTIFY</a>
+          </div>
+          <div class="footer__col">
+            <p class="footer__head">CONTACT</p>
+            <a class="footer__link" href="mailto:iron@forge.gym">IRON@FORGE.GYM</a>
+            <a class="footer__link" href="tel:+10000000000">+1 (000) 000-0000</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 FORGE ATHLETICS</span>
+        <span class="footer__fine">FOOTAGE — PEXELS. BUILT IN THE VOID.</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- libs -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
